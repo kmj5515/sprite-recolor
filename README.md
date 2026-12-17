@@ -1,4 +1,4 @@
-# cat-color-editor
+# sprite-recolor
 
 PNG/GIF 스프라이트의 색만 깔끔하게 바꾸는 리컬러 툴입니다. 외곽선과 셰이딩 단계는 그대로 두고 몸·눈·귀 같은 부위의 색만 바꿉니다.
 
