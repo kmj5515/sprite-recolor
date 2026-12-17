@@ -2,6 +2,16 @@
 
 PNG/GIF 스프라이트의 색만 깔끔하게 바꾸는 리컬러 툴입니다. 외곽선과 셰이딩 단계는 그대로 두고 몸·눈·귀 같은 부위의 색만 바꿉니다.
 
+![GUI 스크린샷](docs/images/gui.png)
+
+## 결과 예시
+
+몸과 눈 색을 규칙 2개로 바꾼 예시입니다. 외곽선, 셀 셰이딩, 하이라이트, 볼과 발 색은 그대로 유지됩니다.
+
+![샘플 전후 비교](docs/images/sample_compare.png)
+
+샘플 이미지 [`docs/images/sample_blob.png`](docs/images/sample_blob.png)로 직접 시험해 볼 수 있습니다.
+
 ## 설치
 
 ```
